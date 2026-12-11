@@ -4,6 +4,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![unsolved-science PR #4806](https://img.shields.io/badge/unsolved--science-PR_%234806-brightgreen)](https://github.com/Okidoki9903/unsolved-science/pull/4806)
 [![Verify Lean 4](https://github.com/sntntHb/toric-example32-separations-lean4/actions/workflows/verify.yml/badge.svg)](https://github.com/sntntHb/toric-example32-separations-lean4/actions/workflows/verify.yml)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25076097.svg)](https://doi.org/10.5281/zenodo.25076097)
 
 Standalone pure Lean 4 (`v4.36.0`, `Init`-only, zero external imports, zero custom axioms) exact determination of every inclusion in **Example 3.2 (Ternary Decics under the non-lexicographic monomial order on $I_{3,5}$)** from C. Goel, S. Hess, and S. Kuhlmann, *Separating Cones defined by Toric Varieties: Some Properties and Open Problems* (`arXiv:2411.06468`, `FORM-20705`).
 
