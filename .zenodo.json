@@ -1,0 +1,23 @@
+{
+  "title": "Exact Cone Filtration of Example 3.2 (Ternary Decics) in Toric Separating Cones (arXiv:2411.06468)",
+  "description": "Standalone pure Lean 4 (v4.36.0, Init-only, zero external imports, zero custom axioms) exact determination of every inclusion in Example 3.2 (Ternary Decics under the non-lexicographic monomial order on $I_{3,5}$) from C. Goel, S. Hess, and S. Kuhlmann, Separating Cones defined by Toric Varieties: Some Properties and Open Problems (arXiv:2411.06468, FORM-20705).",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Takeyama, Keito"
+    }
+  ],
+  "keywords": [
+    "Lean 4",
+    "formal verification",
+    "mathematics"
+  ],
+  "related_identifiers": [
+    {
+      "identifier": "arXiv:2411.06468",
+      "relation": "references",
+      "scheme": "arxiv"
+    }
+  ]
+}

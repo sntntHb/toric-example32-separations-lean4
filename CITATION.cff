@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use this software or formalization, please cite it as below."
+title: "Exact Cone Filtration of Example 3.2 (Ternary Decics) in Toric Separating Cones (arXiv:2411.06468)"
+authors:
+  - family-names: Takeyama
+    given-names: Keito
+repository-code: "https://github.com/sntntHb/toric-example32-separations-lean4"
+license: MIT
+version: "1.0.0"
+date-released: "2026-12-11"
